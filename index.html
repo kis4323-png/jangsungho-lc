@@ -1,0 +1,638 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KB손해보험 장성호 LC | 1:1 맞춤 보장 상담</title>
+<meta name="description" content="병력이 있어도, 건강해도 맞춤형 보장 제시. KB손해보험 장성호 LC 무료 보장 분석.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@600;800&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#14213d;--navy2:#1f3160;--mint:#2bb3a3;--mint-l:#e6f6f4;--sun:#ffc533;--sun-l:#fff6dc;--bg:#f5f7fb;--line:#e2e7f0;--mute:#66708a;--ink:#141a2b;--red:#e0483e;--r:20px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{font-family:Pretendard,-apple-system,"Malgun Gothic",sans-serif;color:var(--ink);background:#fff;line-height:1.65;word-break:keep-all;padding-bottom:84px}
+a{color:inherit}
+.wrap{max-width:1140px;margin:0 auto;padding:0 20px}
+section{padding:72px 0}
+.pill{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:700;padding:6px 14px;border-radius:99px;background:var(--mint-l);color:#127a6e;margin-bottom:14px}
+h2{font-size:clamp(26px,4.2vw,40px);line-height:1.3;letter-spacing:-.02em;font-weight:800;margin-bottom:12px}
+h2 .hl{background:linear-gradient(transparent 62%,var(--sun) 62%)}
+.lead{font-size:17px;color:var(--mute);margin-bottom:36px}
+.cond{display:block;font-size:12px;color:var(--mute);margin-top:8px;line-height:1.6}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-weight:800;border-radius:14px;padding:16px 24px;text-decoration:none;font-size:16px;border:0;cursor:pointer;font-family:inherit;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn-sun{background:var(--sun);color:var(--navy)}
+.btn-navy{background:var(--navy);color:#fff}
+.btn-mint{background:var(--mint);color:#fff}
+.btn-white{background:#fff;color:var(--navy)}
+.btn-kakao{background:#fee500;color:#191919}
+/* header */
+header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:62px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none}
+.logo i{width:36px;height:36px;border-radius:12px;background:var(--navy);color:var(--sun);display:flex;align-items:center;justify-content:center;font-style:normal;font-weight:900}
+.logo b{font-size:17px}.logo small{display:block;font-size:11px;color:var(--mute);font-weight:600;line-height:1}
+header .menu{display:none;gap:22px;font-size:15px;font-weight:600}
+header .menu a{text-decoration:none;color:#3b4560}
+header .menu a:hover{color:var(--mint)}
+.h-tel{padding:10px 16px;font-size:14px;border-radius:12px}
+/* hero */
+.hero{padding:28px 0 56px;background:#fff}
+.hero-box{background:linear-gradient(135deg,var(--navy) 0%,var(--navy2) 55%,#22508a 100%);border-radius:28px;color:#fff;padding:40px 24px;position:relative;overflow:hidden}
+.hero-box:after{content:"";position:absolute;width:340px;height:340px;right:-90px;bottom:-140px;background:radial-gradient(circle,rgba(43,179,163,.55),transparent 70%)}
+.hero-box .pill{background:rgba(255,255,255,.12);color:#bff0e9}
+.hero h1{font-size:clamp(30px,6vw,56px);line-height:1.22;letter-spacing:-.03em;font-weight:900;margin-bottom:18px;position:relative;z-index:1}
+.hero h1 span{color:var(--sun)}
+.hero .sub{font-size:17px;color:#cdd6ea;max-width:560px;margin-bottom:28px;position:relative;z-index:1}
+.hero .cta{display:flex;flex-wrap:wrap;gap:10px;position:relative;z-index:1}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:32px;position:relative;z-index:1}
+.stats div{background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.16);border-radius:16px;padding:14px 10px;text-align:center}
+.stats b{display:block;font-size:22px;color:var(--sun);font-weight:900}
+.stats span{font-size:12px;color:#cdd6ea}
+.hero-lc{display:none}
+/* quick nav */
+.quick{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:22px}
+.quick a{background:var(--bg);border-radius:18px;padding:18px;text-decoration:none;display:flex;flex-direction:column;gap:6px;transition:background .15s}
+.quick a:hover{background:var(--mint-l)}
+.quick a:last-child{grid-column:1/-1}
+.quick .ic{font-size:28px}
+.quick b{font-size:15px}
+.quick small{font-size:12px;color:var(--mute)}
+/* worry */
+.worry{background:var(--bg)}
+.wgrid{display:grid;gap:14px}
+.wcard{background:#fff;border-radius:var(--r);padding:24px;display:flex;gap:16px;align-items:flex-start;box-shadow:0 6px 20px rgba(20,33,61,.05)}
+.wcard .emo{flex:0 0 52px;height:52px;border-radius:16px;background:var(--sun-l);display:flex;align-items:center;justify-content:center;font-size:26px}
+.wcard h3{font-size:17px;margin-bottom:4px}
+.wcard p{font-size:15px;color:var(--mute)}
+.wcard p b{color:#127a6e}
+/* about */
+.about{display:grid;gap:28px;align-items:center}
+.lc-photo{aspect-ratio:1/1;border-radius:28px;background:linear-gradient(160deg,var(--mint-l),#dfe7f7);display:flex;align-items:center;justify-content:center;color:var(--mute);font-size:14px;position:relative}
+.lc-photo .badge{position:absolute;left:18px;bottom:18px;background:#fff;border-radius:14px;padding:10px 14px;font-size:13px;font-weight:700;box-shadow:0 8px 20px rgba(0,0,0,.08)}
+.lc-photo .badge b{color:var(--mint)}
+.promise{display:grid;gap:12px;margin-top:22px}
+.promise div{border:1px solid var(--line);border-radius:16px;padding:16px 18px;display:flex;gap:14px}
+.promise i{font-style:normal;font-weight:900;color:var(--mint);font-size:20px}
+.promise h4{font-size:16px}.promise p{font-size:14px;color:var(--mute)}
+blockquote{font-size:19px;font-weight:600;line-height:1.6;color:var(--navy);margin-top:8px}
+blockquote small{display:block;font-size:14px;color:var(--mute);font-weight:500;margin-top:8px}
+/* health compare */
+.health{background:var(--bg)}
+.duo{display:grid;gap:20px}
+.pcard{background:#fff;border-radius:24px;padding:28px 22px;box-shadow:0 10px 30px rgba(20,33,61,.06);border:2px solid transparent;display:flex;flex-direction:column}
+.pcard.sick{border-color:var(--mint)}
+.pcard.well{border-color:var(--sun)}
+.ptag{align-self:flex-start;font-size:13px;font-weight:800;padding:6px 12px;border-radius:10px;margin-bottom:12px}
+.sick .ptag{background:var(--mint);color:#fff}
+.well .ptag{background:var(--sun);color:var(--navy)}
+.pcard h3{font-size:22px;letter-spacing:-.02em;line-height:1.35}
+.pcard .one{color:var(--mute);margin:6px 0 18px}
+.specs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.specs span{background:var(--bg);border-radius:10px;padding:6px 12px;font-size:13px;font-weight:600}
+.box{border-radius:16px;padding:18px;margin-bottom:16px}
+.sick .box{background:var(--mint-l)}
+.well .box{background:var(--sun-l)}
+.box h4{font-size:15px;margin-bottom:10px}
+.q3{display:grid;gap:8px}
+.q3 div{display:flex;gap:10px;font-size:14px;align-items:flex-start}
+.q3 b{flex:0 0 30px;height:30px;border-radius:10px;background:#fff;display:flex;align-items:center;justify-content:center;font-weight:900;color:#127a6e}
+.well .q3 b{color:#9a6b00}
+.types{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.types span{background:#fff;border-radius:8px;padding:3px 9px;font-size:12px;font-weight:700}
+.chk{list-style:none;display:grid;gap:10px;margin-bottom:16px}
+.chk li{padding-left:28px;position:relative;font-size:15px}
+.chk li:before{content:"";position:absolute;left:0;top:4px;width:18px;height:18px;border-radius:6px;background:var(--mint) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 8.5l2.5 2.5L12 5.5' stroke='white' stroke-width='2' fill='none'/%3E%3C/svg%3E") center/14px no-repeat}
+.well .chk li:before{background-color:#e0a800}
+.chk small{display:block;font-size:12px;color:var(--mute)}
+.alert{border-radius:14px;padding:14px 16px;font-size:14px;background:#fff8ec;border:1px dashed #f0c060;margin-top:auto}
+.alert b{display:block;margin-bottom:2px}
+.alert.red{background:#fff1f0;border-color:#f3a39d}
+.alert.red b{color:var(--red)}
+.vs-table{margin-top:28px;background:#fff;border-radius:20px;overflow:hidden;box-shadow:0 10px 30px rgba(20,33,61,.06)}
+.vs-table table{width:100%;border-collapse:collapse;font-size:15px}
+.vs-table th,.vs-table td{padding:14px 16px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.vs-table thead th{background:var(--navy);color:#fff}
+.vs-table tbody th{color:var(--mute);font-size:14px;width:120px}
+.band{margin-top:28px;border-radius:20px;background:var(--navy);color:#fff;padding:22px 24px;display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between}
+.band p{font-size:18px;font-weight:800}
+.band p small{display:block;font-weight:500;font-size:14px;color:#cdd6ea}
+/* cancer */
+.cgrid{display:grid;gap:14px;margin-bottom:24px}
+.ccard{border-radius:22px;padding:24px;background:var(--bg)}
+.ccard.hero9{background:linear-gradient(135deg,var(--navy),var(--navy2));color:#fff}
+.ccard.hero9 .cond{color:#aebbd8}
+.ccard .n{font-size:56px;font-weight:900;line-height:1;color:var(--sun);letter-spacing:-.04em}
+.ccard .n small{font-size:20px}
+.ccard h3{font-size:18px;margin:10px 0 6px}
+.ccard p{font-size:15px}
+.ccard:not(.hero9) p{color:#4a5573}
+.ccard .ic{font-size:30px}
+.wv{display:grid;gap:14px}
+.wv div{border:2px solid var(--line);border-radius:20px;padding:22px}
+.wv h4{font-size:17px;margin-bottom:6px}
+.wv h4 span{font-size:12px;padding:3px 9px;border-radius:8px;background:var(--mint-l);color:#127a6e;margin-left:6px;vertical-align:middle}
+.wv p{font-size:15px;color:#4a5573}
+/* dental */
+.dental{background:var(--mint-l)}
+.dwrap{background:#fff;border-radius:22px;overflow:hidden;box-shadow:0 10px 30px rgba(20,33,61,.06)}
+.dtable{width:100%;border-collapse:collapse;font-size:15px}
+.dtable th{background:var(--mint);color:#fff;padding:14px;text-align:left}
+.dtable td{border-bottom:1px solid var(--line);padding:13px 14px}
+.dtable td:first-child{font-weight:800;color:#127a6e;white-space:nowrap}
+/* driver */
+.dgrid{display:grid;gap:14px}
+.dcard{border-radius:22px;padding:24px;border:1px solid var(--line);position:relative;overflow:hidden}
+.dcard .ic{width:52px;height:52px;border-radius:16px;background:var(--navy);display:flex;align-items:center;justify-content:center;font-size:24px;margin-bottom:14px}
+.dcard h3{font-size:18px;margin-bottom:6px}
+.dcard p{font-size:15px;color:#4a5573}
+.dcard .amt{font-size:15px;font-weight:800;color:var(--navy);background:var(--sun-l);display:inline-block;padding:3px 10px;border-radius:8px;margin-bottom:8px}
+/* process */
+.process{background:var(--navy);color:#fff}
+.process .lead{color:#cdd6ea}
+.process .pill{background:rgba(255,255,255,.1);color:#bff0e9}
+.flow{display:grid;gap:12px}
+.flow div{background:rgba(255,255,255,.07);border-radius:20px;padding:22px}
+.flow b{display:inline-flex;width:34px;height:34px;border-radius:12px;background:var(--sun);color:var(--navy);align-items:center;justify-content:center;font-weight:900;margin-bottom:10px}
+.flow h4{font-size:17px}
+.flow p{font-size:14px;color:#cdd6ea}
+/* form */
+.consult{background:var(--bg)}
+.fbox{background:#fff;border-radius:28px;box-shadow:0 20px 50px rgba(20,33,61,.1);overflow:hidden;display:grid}
+.fhead{background:linear-gradient(135deg,var(--mint),#1d8f83);color:#fff;padding:30px 24px}
+.fhead h2{color:#fff}
+.fhead p{color:#e2fbf7}
+.fhead .callcard{display:flex;align-items:center;gap:14px;margin-top:22px;background:rgba(255,255,255,.15);border-radius:18px;padding:16px;text-decoration:none}
+.fhead .callcard i{flex:0 0 48px;height:48px;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center;font-style:normal;font-size:22px}
+.fhead .callcard b{display:block;font-size:24px;font-weight:900;letter-spacing:-.01em}
+.fhead .callcard small{font-size:13px;color:#e2fbf7}
+.fhead ul{list-style:none;margin-top:20px;font-size:14px;display:grid;gap:6px}
+form{padding:28px 24px}
+.fgrid{display:grid;gap:16px}
+.fld{display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:700;color:#3b4560}
+.fld em{color:var(--red);font-style:normal}
+.fld input[type=text],.fld input[type=tel],.fld select,.fld textarea{font:inherit;font-size:16px;font-weight:500;padding:14px 16px;border:1.5px solid var(--line);border-radius:14px;background:var(--bg);width:100%}
+.fld input:focus,.fld select:focus,.fld textarea:focus{outline:none;border-color:var(--mint);background:#fff}
+.radios{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.radios label{border:1.5px solid var(--line);border-radius:14px;padding:13px;text-align:center;font-weight:700;cursor:pointer;background:var(--bg);font-size:16px}
+.radios input{accent-color:var(--mint);margin-right:6px}
+.radios label:has(input:checked){border-color:var(--mint);background:var(--mint-l);color:#127a6e}
+.consent{margin-top:20px;border-radius:16px;background:var(--bg);padding:16px}
+.consent-title{font-weight:800;font-size:14px;margin-bottom:8px}
+.consent-text{max-height:140px;overflow:auto;font-size:12px;line-height:1.6;color:#4a5573;padding-right:6px}
+.consent-text p{margin-bottom:6px}
+.agree{display:flex;gap:10px;align-items:center;margin-top:12px;font-weight:800;font-size:15px}
+.agree input{width:22px;height:22px;accent-color:var(--mint)}
+.f-btns{display:grid;gap:10px;margin-top:20px}
+.f-btns .btn{width:100%;padding:18px}
+.form-msg{margin-top:12px;font-size:14px;font-weight:700}
+.form-msg.ok{color:#127a6e}.form-msg.err{color:var(--red)}
+/* notice */
+details{border-radius:16px;background:var(--bg);margin-bottom:10px}
+summary{padding:18px 20px;font-weight:800;cursor:pointer;font-size:15px}
+.acc-body{padding:0 20px 18px;font-size:13px;line-height:1.6;color:#3b4560}
+.acc-body p{margin-bottom:10px}
+/* footer */
+footer{background:#0e1730;color:#b7c0d6;padding:48px 0 36px;font-size:13px;line-height:1.6}
+.legal-box{border:1px solid #33416a;border-radius:16px;padding:22px;margin-bottom:24px}
+.legal-box p{margin-bottom:10px}
+.lb-title{color:#fff;font-weight:800;margin:8px 0 6px}
+.legal-box .sep{color:#55618a;margin:0 6px}
+.tel-list{list-style:none;margin-bottom:10px}
+.tel-list a{color:var(--sun);font-weight:800}
+.lb-note{color:#fff}
+.review-list ul{list-style:none;margin-bottom:14px}
+.review-list li{padding:2px 0}
+.copy{margin-top:20px;color:#7884a3;font-size:12px}
+/* A안 요소: 명조 인사말 · 프로필 카드 */
+.serif{font-family:"Noto Serif KR",serif}
+.lc-photo{background:none;overflow:hidden}
+.lc-photo img{width:100%;height:100%;object-fit:cover;object-position:50% 20%;border-radius:28px}
+.about h2{font-family:"Noto Serif KR",serif;letter-spacing:-.01em}
+blockquote{font-family:"Noto Serif KR",serif;font-weight:600;border-left:5px solid var(--sun);padding:6px 0 6px 20px}
+blockquote small{font-family:Pretendard,sans-serif}
+.hero-lc .ph{padding:0;overflow:hidden}
+.hero-lc .ph img{width:100%;height:100%;object-fit:cover;object-position:50% 20%}
+.hero-lc b{font-family:"Noto Serif KR",serif}
+.hero-lc ul{list-style:none;margin-top:12px;border-top:1px solid rgba(255,255,255,.18);padding-top:10px;font-size:14px;color:#dfe6f5}
+.hero-lc li{padding:3px 0 3px 22px;position:relative}
+.hero-lc li:before{content:"✓";position:absolute;left:0;color:var(--sun);font-weight:900}
+.m-profile{display:flex;gap:14px;align-items:center;margin-top:26px;position:relative;z-index:1;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:18px;padding:12px}
+.m-profile img{width:64px;height:64px;border-radius:50%;object-fit:cover;object-position:50% 20%;border:2px solid var(--sun)}
+.m-profile b{font-family:"Noto Serif KR",serif;font-size:17px;display:block}
+.m-profile span{font-size:13px;color:#cdd6ea}
+/* mobile floating bar */
+.mbar{position:fixed;left:12px;right:12px;bottom:12px;z-index:60;display:grid;grid-template-columns:1.3fr 1fr auto;gap:8px;padding:8px;background:#fff;border-radius:20px;box-shadow:0 10px 30px rgba(20,33,61,.25)}
+.mbar a{display:flex;align-items:center;justify-content:center;gap:6px;height:52px;border-radius:14px;text-decoration:none;font-weight:800;font-size:15px}
+.mbar .m-tel{background:var(--navy);color:#fff}
+.mbar .m-form{background:var(--sun);color:var(--navy)}
+.mbar .m-kakao{background:#fee500;width:52px;font-size:20px}
+.fab{display:none}
+@media(min-width:768px){
+  body{padding-bottom:0}
+  header .menu{display:flex}
+  .hero-box{padding:64px 56px;display:grid;grid-template-columns:1.4fr 1fr;gap:40px;align-items:center}
+  .m-profile{display:none}
+  .hero-lc{display:block;position:relative;z-index:1;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:24px;padding:22px}
+  .hero-lc .ph{aspect-ratio:1/1;border-radius:18px;background:rgba(255,255,255,.1);display:flex;align-items:center;justify-content:center;font-size:13px;color:#aebbd8;margin-bottom:14px}
+  .hero-lc b{font-size:20px}.hero-lc p{font-size:14px;color:#cdd6ea}
+  .quick{grid-template-columns:repeat(5,1fr)}
+  .quick a:last-child{grid-column:auto}
+  .wgrid{grid-template-columns:1fr 1fr}
+  .about{grid-template-columns:.9fr 1.1fr;gap:56px}
+  .duo{grid-template-columns:1fr 1fr}
+  .cgrid{grid-template-columns:1.3fr 1fr 1fr}
+  .cgrid .ccard.hero9{grid-row:span 2}
+  .wv{grid-template-columns:1fr 1fr}
+  .dgrid{grid-template-columns:repeat(4,1fr)}
+  .flow{grid-template-columns:repeat(4,1fr)}
+  .fbox{grid-template-columns:.85fr 1.15fr}
+  .fhead{padding:44px 36px}
+  form{padding:40px 36px}
+  .fgrid{grid-template-columns:1fr 1fr}
+  .fld.full{grid-column:1/-1}
+  .f-btns{grid-template-columns:1.4fr 1fr}
+  .f-btns .btn-navy{grid-column:1/-1}
+  .mbar{display:none}
+  .fab{display:flex;position:fixed;right:24px;bottom:24px;z-index:60;align-items:center;gap:10px;background:var(--navy);color:#fff;text-decoration:none;border-radius:99px;padding:14px 22px 14px 14px;font-weight:800;box-shadow:0 12px 30px rgba(20,33,61,.35)}
+  .fab i{width:40px;height:40px;border-radius:50%;background:var(--sun);display:flex;align-items:center;justify-content:center;font-style:normal;font-size:18px}
+  .fab small{display:block;font-size:11px;color:#aebbd8;font-weight:600}
+  section{padding:100px 0}
+}
+@media(max-width:767px){
+  .dtable thead,.vs-table thead{display:none}
+  .dtable,.dtable tbody,.dtable tr,.dtable td,.vs-table table,.vs-table tbody,.vs-table tr,.vs-table th,.vs-table td{display:block;width:100%}
+  .dtable tr{padding:12px 16px;border-bottom:8px solid var(--mint-l)}
+  .dtable td{border:0;padding:4px 0;display:flex;gap:12px;font-size:14px}
+  .dtable td:before{content:attr(data-l);flex:0 0 72px;color:var(--mute);font-weight:600;font-size:13px}
+  .vs-table tr{padding:10px 16px;border-bottom:1px solid var(--line)}
+  .vs-table th,.vs-table td{border:0;padding:4px 0}
+  .vs-table td:before{content:attr(data-l);display:block;font-size:12px;color:var(--mute);font-weight:700}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a href="#top" class="logo"><i>장</i><span><small>KB손해보험 LC</small><b>장성호</b></span></a>
+    <nav class="menu"><a href="#health">건강보험</a><a href="#cancer">암보험</a><a href="#dental">치아보험</a><a href="#driver">운전자보험</a><a href="#consult">상담신청</a></nav>
+    <a class="btn btn-navy h-tel" href="tel:010-8588-6479">📞 전화 상담</a>
+  </div>
+</header>
+
+<main id="top">
+<!-- 1. HERO -->
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-box">
+      <div>
+        <span class="pill">🩺 1:1 맞춤 보장 분석 · 상담 무료</span>
+        <h1>병력이 있어도,<br>건강해도<br><span>맞춤형 보장</span> 제시</h1>
+        <p class="sub">KB손해보험 전문 LC 장성호가 고객님의 건강 상태와 라이프 사이클에 꼭 맞는 최적의 보장 솔루션을 약속드립니다.</p>
+        <div class="cta">
+          <a class="btn btn-sun" href="#consult">무료 보장 분석 받기</a>
+          <a class="btn btn-white" href="tel:010-8588-6479">📞 010-8588-6479</a>
+        </div>
+        <div class="m-profile"><img src="images/profile.jpg" alt="장성호 LC"><div><b>장성호 LC</b><span>KB손해보험 Life Consultant · 직통 010-8588-6479</span></div></div>
+        <div class="stats">
+          <div><b>5</b><span>핵심 상품 라인업</span></div>
+          <div><b>7</b><span>간편심사 유형</span></div>
+          <div><b>1:1</b><span>LC 직접 상담</span></div>
+        </div>
+      </div>
+      <div class="hero-lc">
+        <div class="ph"><img src="images/profile.jpg" alt="KB손해보험 장성호 LC"></div>
+        <b>장성호 LC</b>
+        <p>KB손해보험 Life Consultant</p>
+        <ul><li>유병자·건강체 맞춤 건강보험 설계</li><li>기존 보험 보장 분석 · 중복/부족 점검</li><li>가입 후 보험금 청구까지 함께</li></ul>
+      </div>
+    </div>
+    <div class="quick">
+      <a href="#health"><span class="ic">💊</span><b>유병자 간편건강</b><small>병력 있어도 가입 검토</small></a>
+      <a href="#health"><span class="ic">💪</span><b>건강체 할인</b><small>무사고 할인형</small></a>
+      <a href="#cancer"><span class="ic">🎗️</span><b>9회주는 암보험</b><small>통합암진단 최대 9회</small></a>
+      <a href="#dental"><span class="ic">🦷</span><b>치아보험</b><small>임플란트·크라운</small></a>
+      <a href="#driver"><span class="ic">🚗</span><b>운전자보험</b><small>벌금·변호사·합의금</small></a>
+    </div>
+  </div>
+</section>
+
+<!-- 2. WORRY -->
+<section class="worry">
+  <div class="wrap">
+    <span class="pill">이런 분께 추천해요</span>
+    <h2>혹시 이런 고민 <span class="hl">있으신가요?</span></h2>
+    <p class="lead">하나라도 해당된다면, 상담만으로도 방향이 잡힙니다.</p>
+    <div class="wgrid">
+      <div class="wcard"><span class="emo">🏥</span><div><h3>"병원 다닌 기록이 있어서 가입이 안 될 것 같아요"</h3><p><b>간편심사(3.N.5)</b>로 건강 상태에 맞는 가입 경로를 찾아드려요.</p></div></div>
+      <div class="wcard"><span class="emo">💸</span><div><h3>"건강한데 보험료가 너무 비싸요"</h3><p><b>무사고 할인형</b> 상품으로 보험료 부담을 줄이는 방법을 안내해요.</p></div></div>
+      <div class="wcard"><span class="emo">📋</span><div><h3>"지금 보험이 제대로 된 건지 모르겠어요"</h3><p><b>기존 보험 점검</b>으로 중복·부족한 보장을 정리해 드려요.</p></div></div>
+      <div class="wcard"><span class="emo">🧩</span><div><h3>"암·치아·운전 사고, 하나씩 챙기고 싶어요"</h3><p>꼭 필요한 보장만 <b>골라서</b> 예산에 맞게 설계해 드려요.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 3. ABOUT -->
+<section id="about">
+  <div class="wrap about">
+    <div class="lc-photo"><img src="images/profile.jpg" alt="KB손해보험 장성호 LC"><span class="badge">KB손해보험 <b>LC 장성호</b></span></div>
+    <div>
+      <span class="pill">담당 LC 소개</span>
+      <h2>팔기 전에,<br><span class="hl">먼저 분석합니다</span></h2>
+      <blockquote class="serif">"보험은 한 번 가입하면 수십 년을 함께합니다. 고객님의 건강 상태, 가족, 예산을 먼저 듣고 꼭 필요한 보장만 정직하게 제안드리겠습니다."<small>— 장성호 LC</small></blockquote>
+      <div class="promise">
+        <div><i>01</i><span><h4>정확한 분석</h4><p>기존 보험부터 점검하고, 필요한 것만 제안합니다.</p></span></div>
+        <div><i>02</i><span><h4>쉬운 설명</h4><p>면책·감액 기간까지 고객님 언어로 미리 알려드립니다.</p></span></div>
+        <div><i>03</i><span><h4>끝까지 관리</h4><p>가입 후 보험금 청구, 보장 변경까지 함께합니다.</p></span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 4. HEALTH -->
+<section class="health" id="health">
+  <div class="wrap">
+    <span class="pill">건강보험 비교</span>
+    <h2>내 건강 상태에 맞는<br><span class="hl">건강보험 고르기</span></h2>
+    <p class="lead">왼쪽은 병력이 있는 분, 오른쪽은 건강한 분을 위한 상품이에요.</p>
+    <div class="duo">
+      <article class="pcard sick">
+        <span class="ptag">💊 병력이 있어요 · 유병자 전용</span>
+        <h3>KB 3.N.5 슬기로운<br>간편건강보험 PLUS</h3>
+        <p class="one">병력이 있어도, 간단한 질문 3가지로 가입을 검토할 수 있어요.</p>
+        <div class="specs"><span>만 15~89세 (담보별 상이)</span><span>90·95·100세 만기</span><span>10·15·20·25·30년납</span></div>
+        <div class="box">
+          <h4>'3.N.5'는 이런 뜻이에요</h4>
+          <div class="q3">
+            <div><b>3</b><span>최근 3개월 내 질병확정·의심소견, 입원, 수술, 추가검사 의사소견 여부</span></div>
+            <div><b>N</b><span>최근 N년 내 입원 또는 수술 여부 (N=0~6)</span></div>
+            <div><b>5</b><span>최근 5년 내 6대 질병(암, 뇌졸중증, 심근경색, 협심증, 심장판막증, 간경화증) 진단·입원·수술 여부</span></div>
+          </div>
+          <div class="types"><span>3.0.5</span><span>3.1.5</span><span>3.2.5</span><span>3.3.5</span><span>3.4.5</span><span>3.5.5</span><span>3.6.5</span></div>
+        </div>
+        <ul class="chk">
+          <li>3대 질병(암·뇌혈관·허혈성심장) 진단·수술·입원·주요치료비<small>해당 특약 가입 시 보장</small></li>
+          <li>부정맥진단비(I49), 혈전용해치료비, 항암방사선치료비<small>해당 특약 가입 시 보장</small></li>
+          <li>상해/질병 1~5종 수술비, 112대 질병수술비<small>해당 특약 가입 시 보장</small></li>
+          <li>상급종합·종합병원 입원일당 (1인실, 2~3인실)<small>해당 특약 가입 시 보장</small></li>
+          <li>간병인사용·간호간병통합서비스 입원일당, 간병인사용 입원지원금<small>해당 특약 가입 시 보장</small></li>
+          <li>골절·화상·통풍·대상포진 진단비, 응급실내원비(응급)<small>해당 특약 가입 시 보장</small></li>
+        </ul>
+        <div class="alert"><b>⏳ 감액·면책 안내</b>암 보장개시일은 가입 후 90일 경과일 다음 날(1년 미만 진단 시 50% 지급). 뇌혈관·허혈성심장·부정맥 진단비는 90일 미만 10%, 90일 이상 1년 미만 50% 지급.</div>
+      </article>
+      <article class="pcard well">
+        <span class="ptag">💪 건강한 편이에요 · 건강체 할인형</span>
+        <h3>KB 5.10.10<br>플러스 건강보험</h3>
+        <p class="one">건강하게 지내온 만큼, 보험료 할인으로 돌려받으세요.</p>
+        <div class="specs"><span>건강체 (무사고 우대형)</span><span>최대 10년 무사고 할인</span><span>매년 추가 할인</span></div>
+        <div class="box">
+          <h4>무사고 할인, 이렇게 적용돼요</h4>
+          <div class="q3">
+            <div><b>①</b><span>가입 시점부터 최대 10년 무사고 할인을 적용받아 보험료 부담을 낮춰 시작</span></div>
+            <div><b>②</b><span>가입 후에도 매년 건강 상태를 확인해 무사고 조건 충족 시 보험료 추가 할인</span></div>
+          </div>
+          <small class="cond">※ 사고나 병원 이용 시 할인 혜택이 중단될 수 있습니다.</small>
+        </div>
+        <ul class="chk">
+          <li>2대 질병(뇌·심장) 주요치료비 — 최초 진단 확정일부터 10년간 연 1회<small>해당 특약 가입 시 보장 · 가입 후 1년 이내 진단 시 50% 지급</small></li>
+          <li>116대 질병수술비(I~VI) — 한국인 다빈도 116가지 질병 수술<small>해당 특약 가입 시 보장 · 눈 질환 직접 치료 목적 레이저 수술은 60일 내 2회 이상 시 1회만 지급, 60일 경과 후 재보장 가능</small></li>
+        </ul>
+        <div class="alert red"><b>🚫 이런 경우 가입이 어려워요</b>최근 3개월 내 입원·수술·추가검사 소견을 받은 경우, 5년 이내 암·심근경색 등 중증 질환 기록이 있는 경우 → 왼쪽 간편건강보험을 안내해 드려요.</div>
+      </article>
+    </div>
+    <div class="vs-table">
+      <table>
+        <thead><tr><th>한눈에 비교</th><th>3.N.5 슬기로운 간편건강 PLUS</th><th>5.10.10 플러스 건강보험</th></tr></thead>
+        <tbody>
+          <tr><th>대상</th><td data-l="3.N.5 간편건강">만 15~89세 (유병자)</td><td data-l="5.10.10 건강보험">건강체 (무사고 우대형)</td></tr>
+          <tr><th>심사·특징</th><td data-l="3.N.5 간편건강">3.0.5~3.6.5 간편심사</td><td data-l="5.10.10 건강보험">최대 10년 무사고 할인, 매년 추가 할인</td></tr>
+          <tr><th>주요 보장</th><td data-l="3.N.5 간편건강">3대질병, 부정맥, 112대 수술비, 간병인사용일당 <small class="cond">해당 특약 가입 시</small></td><td data-l="5.10.10 건강보험">2대질병 주요치료비(10년 연1회), 116대 질병수술비 <small class="cond">해당 특약 가입 시</small></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="band"><p>어떤 상품이 맞는지 헷갈리세요?<small>건강 상태만 알려주시면 가입 가능한 상품부터 찾아드려요.</small></p><a class="btn btn-sun" href="#consult">1분 상담 신청</a></div>
+  </div>
+</section>
+
+<!-- 5. CANCER -->
+<section id="cancer">
+  <div class="wrap">
+    <span class="pill">🎗️ 암보험</span>
+    <h2>KB 9회주는 <span class="hl">암보험Plus</span></h2>
+    <p class="lead">한 번으로 끝나지 않는 암, 보장도 여러 번 준비하세요.</p>
+    <div class="cgrid">
+      <div class="ccard hero9"><p class="n">최대 9<small>회</small></p><h3>통합암진단비</h3><p>통합암진단비 보장 하나로 암종별(전이암 포함) 최대 9번까지 암진단비를 보장합니다.</p><small class="cond">해당 특약 가입 시 · 암 보장개시일: 가입 후 91일부터</small></div>
+      <div class="ccard"><span class="ic">👵</span><h3>최대 75세까지 가입</h3><p>고령화 시대를 고려한 가입 연령</p></div>
+      <div class="ccard"><span class="ic">☢️</span><h3>남녀생식기암 항암방사선 신설</h3><p>전립선암 등 · 항암중입자방사선 등 선진 치료기술 포함</p><small class="cond">해당 특약 가입 시</small></div>
+      <div class="ccard"><span class="ic">🏥</span><h3>병원급별 통원일당</h3><p>상급종합·종합·일반병원 구분 보장</p><small class="cond">해당 특약 가입 시</small></div>
+      <div class="ccard"><span class="ic">🛡️</span><h3>납입면제 2가지 유형</h3><p>7대 / 3대 납입면제형 중 선택</p><small class="cond">해당 특약 가입 시</small></div>
+    </div>
+    <div class="wv">
+      <div><h4>1종 1형 <span>7대 납입면제형</span></h4><p>암 보장개시일 이후 암(유사암 제외), 일반상해 80% 이상 후유장해, 질병 80% 이상 후유장해, 뇌졸중, 급성심근경색증, 양성뇌종양, 만성당뇨합병증 진단 시 차회 이후 보장보험료 납입면제</p><small class="cond">해당 특약 가입 시</small></div>
+      <div><h4>1종 2형 <span>3대 납입면제형</span></h4><p>암 보장개시일 이후 암(유사암 제외), 일반상해 80% 이상 후유장해, 질병 80% 이상 후유장해 발생 시 납입면제</p><small class="cond">해당 특약 가입 시</small></div>
+    </div>
+  </div>
+</section>
+
+<!-- 6. DENTAL -->
+<section class="dental" id="dental">
+  <div class="wrap">
+    <span class="pill" style="background:#fff">🦷 치아보험</span>
+    <h2>KB The건강한 <span class="hl">치아보험</span></h2>
+    <p class="lead">비싼 치과 치료비, 미리 준비하세요. 비급여 중심으로 본인부담이 큰 치료비를 집중 보장해요. <small class="cond" style="display:inline">(해당 특약 가입 시)</small></p>
+    <div class="dwrap">
+      <table class="dtable">
+        <thead><tr><th>구분</th><th>치료 세부 항목</th><th>면책/감액 기간 (질병 기준)</th><th>보장 한도 및 조건 (해당 특약 가입 시)</th></tr></thead>
+        <tbody>
+<tr><td data-l="구분">보존치료</td><td data-l="치료 항목">충전치료 (아말감, GI)</td><td data-l="면책/감액">면책 90일 (1년 내 5% 지급)</td><td data-l="보장 한도">보장 개수 제한 없음</td></tr>
+<tr><td data-l="구분">보존치료</td><td data-l="치료 항목">충전치료 (레진, 인·온레이)</td><td data-l="면책/감액">면책 90일 (1년 내 25% 지급)</td><td data-l="보장 한도">보장 개수 제한 없음</td></tr>
+<tr><td data-l="구분">보존치료</td><td data-l="치료 항목">크라운 치료</td><td data-l="면책/감액">면책 90일 (1년 내 50% 지급)</td><td data-l="보장 한도">연간 3개 한도</td></tr>
+<tr><td data-l="구분">보철치료</td><td data-l="치료 항목">임플란트</td><td data-l="면책/감액">면책 90일 (2년 내 50% 지급)</td><td data-l="보장 한도">보장 개수 제한 없음</td></tr>
+<tr><td data-l="구분">보철치료</td><td data-l="치료 항목">브릿지</td><td data-l="면책/감액">면책 90일 (2년 내 25% 지급)</td><td data-l="보장 한도">보장 개수 제한 없음</td></tr>
+<tr><td data-l="구분">보철치료</td><td data-l="치료 항목">틀니 (가철성 의치)</td><td data-l="면책/감액">면책 90일 (2년 내 50% 지급)</td><td data-l="보장 한도">연간 1회 한도</td></tr>
+<tr><td data-l="구분">예방/진단</td><td data-l="치료 항목">스케일링 / 파노라마(X-ray)</td><td data-l="면책/감액">면책 90일 (감액 기간 없음)</td><td data-l="보장 한도">스케일링 연 1회 / 파노라마 제한 없음</td></tr>
+<tr><td data-l="구분">치료/발치</td><td data-l="치료 항목">치수치료 / 치조골이식술</td><td data-l="면책/감액">면책 90일 (치수 1년 50%, 치조골 2년 50%)</td><td data-l="보장 한도">보장 개수 제한 없음</td></tr>
+<tr><td data-l="구분">치료/발치</td><td data-l="치료 항목">영구치 상실 / 발치치료비</td><td data-l="면책/감액">면책 90일 (영구치상실 감액 없음, 발치 면책 없음)</td><td data-l="보장 한도">보장 개수 제한 없음</td></tr>
+
+        </tbody>
+      </table>
+    </div>
+    <small class="cond">※ 모든 보장 항목은 해당 특약 가입 시 보장됩니다.</small>
+    <div class="alert" style="margin-top:18px;background:#fff"><b>💰 목돈이 필요할 땐, 중도인출</b>계약일로부터 2년 경과 후, 기본계약 해약환급금과 적립부분 해약환급금 중 적은 금액(대출원리금 차감 후)의 80% 한도 내에서 연 12회 중도인출 가능. 단, 중도인출 시 만기 및 해약환급금이 감소합니다.</div>
+  </div>
+</section>
+
+<!-- 7. DRIVER -->
+<section id="driver">
+  <div class="wrap">
+    <span class="pill">🚗 운전자보험</span>
+    <h2>KB 플러스 <span class="hl">운전자상해보험</span></h2>
+    <p class="lead">사고는 한순간, 법률 비용은 오래갑니다.</p>
+    <div class="dgrid">
+      <div class="dcard"><div class="ic">⚖️</div><span class="amt">대인 최대 3,000만 원</span><h3>자동차사고 벌금</h3><p>대인 사고 최대 3,000만 원, 대물 사고당 500만 원 한도 실손보상</p><small class="cond">해당 특약 가입 시</small></div>
+      <div class="dcard"><div class="ic">👨‍⚖️</div><span class="amt">경찰조사 단계부터</span><h3>변호사선임비용</h3><p>불기소·약식기소 포함, 실제 지출비용 한도 내. 요건 충족 시 변호사선임 현물급부 선택 가능</p><small class="cond">해당 특약 가입 시</small></div>
+      <div class="dcard"><div class="ic">🤝</div><span class="amt">피해자 6주 이상</span><h3>교통사고처리지원금</h3><p>중상해·12대 중과실 사고 포함, 구간별 가입 한도 내 실손 합의금 지원</p><small class="cond">해당 특약 가입 시</small></div>
+      <div class="dcard"><div class="ic">🩹</div><span class="amt">일상 생활 속 사고</span><h3>일상 상해</h3><p>상해수술비, 골절진단비(치아파절 제외)</p><small class="cond">해당 특약 가입 시</small></div>
+    </div>
+    <div class="alert red" style="margin-top:18px"><b>🚫 보상에서 제외되는 사고</b>음주, 무면허, 뺑소니(도주), 보복운전 사고는 보상에서 엄격히 제외됩니다.</div>
+  </div>
+</section>
+
+<!-- 8. PROCESS -->
+<section class="process">
+  <div class="wrap">
+    <span class="pill">상담 절차</span>
+    <h2>상담은 이렇게 진행돼요</h2>
+    <p class="lead">분석만 받아보셔도 괜찮아요. 가입 여부는 고객님이 결정합니다.</p>
+    <div class="flow">
+      <div><b>1</b><h4>상담 신청</h4><p>폼 작성 또는 전화 한 통 (1분)</p></div>
+      <div><b>2</b><h4>LC 직접 연락</h4><p>편한 시간에 장성호 LC가 연락드려요</p></div>
+      <div><b>3</b><h4>보장 분석</h4><p>기존 보험과 건강 상태를 함께 점검</p></div>
+      <div><b>4</b><h4>맞춤 설계</h4><p>필요한 보장만 담은 설계안 제시</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 9. FORM -->
+<section class="consult" id="consult">
+  <div class="wrap">
+    <div class="fbox">
+      <div class="fhead">
+        <span class="pill" style="background:rgba(255,255,255,.2);color:#fff">무료 상담 신청</span>
+        <h2>무료 보장 분석,<br>지금 신청하세요</h2>
+        <p>부담 갖지 마세요. 분석만 받아보셔도 됩니다.</p>
+        <a class="callcard" href="tel:010-8588-6479"><i>📞</i><span><small>장성호 LC 직통 전화</small><b>010-8588-6479</b></span></a>
+        <ul><li>✓ 상담·보장 분석 비용 없음</li><li>✓ 장성호 LC가 직접 연락</li><li>✓ 원치 않으시면 언제든 연락 중지 요청 가능</li></ul>
+      </div>
+      <form id="consult-form" novalidate>
+<div class="fgrid">
+  <label class="fld"><span>이름 <em>*</em></span><input type="text" name="name" placeholder="홍길동" required autocomplete="name"></label>
+  <label class="fld"><span>생년월일 (6자리) <em>*</em></span><input id="f-birth" type="text" name="birth" inputmode="numeric" placeholder="예) 750101" required></label>
+  <div class="fld"><span>성별 <em>*</em></span>
+    <div class="radios"><label><input type="radio" name="gender" value="남" required> 남</label><label><input type="radio" name="gender" value="여"> 여</label></div>
+  </div>
+  <label class="fld"><span>연락처 <em>*</em></span><input id="f-phone" type="tel" name="phone" inputmode="numeric" placeholder="010-0000-0000" required autocomplete="tel"></label>
+  <label class="fld full"><span>관심 상품 (선택)</span>
+    <select name="product"><option value="">선택해 주세요</option><option>보장 분석 (기존 보험 점검)</option><option>유병자 간편건강보험 (3.N.5)</option><option>건강체 할인 건강보험 (5.10.10)</option><option>9회주는 암보험Plus</option><option>The건강한 치아보험</option><option>플러스 운전자상해보험</option></select></label>
+  <label class="fld full"><span>문의사항 (선택)</span><textarea name="memo" rows="3" placeholder="복용 중인 약, 과거 병력, 궁금한 점을 자유롭게 적어주세요."></textarea></label>
+</div>
+
+<div class="consent">
+  <p class="consent-title">개인(신용)정보 수집·이용 동의 (필수)</p>
+  <div class="consent-text">
+    <p><b>수집·이용 목적:</b> 서비스 이용에 따른 본인 식별 절차 및 개인 맞춤 서비스 제공 / 보험상품, 서비스 소개 및 판매, 사은·판촉행사 안내(전화, SMS 포함) / 고지사항 전달, 본인 의사 확인, 불만 처리 등 원활한 보험 관련 의사소통 경로의 확보</p>
+    <p><b>수집·이용 항목:</b> 성명, 생년월일, 성별, 연락처</p>
+    <p><b>보유 및 이용기간:</b> 수집·이용 동의일로부터 고객의 동의 철회 시까지 보관 (1544-1683으로 전화 시 철회 가능, 단 최대 3년)</p>
+    <p><b>동의 거부 권리 및 불이익:</b> 이용자는 개인정보 수집 동의를 거부할 권리가 있으며, 동의하지 않을 경우 보험 설계 및 상담 서비스 제공이 제한됩니다.</p>
+    <p><b>마케팅 중지 청구(Do-Not Call):</b> 개인(신용)정보 제공 및 이용에 동의한 이후에도 전화(1544-1683) 및 서면 등을 통해 언제든지 마케팅 활동에 대한 중지를 요청할 수 있습니다.</p>
+    <p>근거: 개인정보보호법 제15조·제22조, 신용정보의 이용 및 보호에 관한 법률 제32조·제33조</p>
+  </div>
+  <label class="agree"><input type="checkbox" name="agree" required> 위 개인(신용)정보 수집·이용에 동의합니다.</label>
+</div>
+
+        <div class="f-btns">
+          <button type="submit" class="btn btn-mint">가입 상담 신청</button>
+          <a class="btn btn-kakao" href="#" data-todo="카카오톡 채널 URL 교체">💬 카카오톡 상담</a>
+          <a class="btn btn-navy" href="tel:010-8588-6479">📞 전화로 바로 상담</a>
+        </div>
+        <p id="form-msg" class="form-msg" role="status"></p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- 10. NOTICE -->
+<section style="padding-top:56px;padding-bottom:56px">
+  <div class="wrap">
+    <h2 style="font-size:24px;margin-bottom:20px">보험 가입 전 꼭 확인하세요</h2>
+<details><summary>계약 체결 전 유의사항 및 알릴 의무</summary><div class="acc-body">
+<p><b>계약 체결 전 확인 사항:</b> 보험계약 체결 전 상품설명서 및 약관을 반드시 읽어보아야 하며, 보험계약자 및 피보험자는 상품명, 보험기간, 보험료, 납입기간 등을 확인해야 합니다.</p>
+<p><b>계약 전 알릴 의무:</b> 청약 시 청약서 질문사항(과거 건강상태, 직업 등)에 대해 사실대로 알려야 하며, 고의 또는 중대한 과실로 이를 위반할 경우 보험금 지급이 거절되거나 계약이 해지될 수 있습니다.</p>
+<p><b>계약 후 알릴 의무:</b> 보험기간 중 피보험자의 직업 또는 직무 변경으로 인한 위험 증가 시 지체 없이 회사에 알리고 승인받아야 하며, 미통지 시 보험금 지급이 거절될 수 있습니다.</p>
+<p><b>기존 계약 해지 후 신규 체결 시 불이익:</b> 기존 보험계약을 해지하고 새로운 보험계약을 체결할 경우, 질병 이력이나 연령 증가로 인해 가입이 거절되거나 보험료가 인상될 수 있고, 새로운 면책기간 적용 및 보장 제한 등 기타 불이익이 발생할 수 있습니다.</p>
+</div></details>
+<details><summary>소비자 권리 보호 제도</summary><div class="acc-body">
+<p><b>청약철회 권리:</b> 보험증권을 받은 날부터 15일 이내(청약한 날부터 30일 이내, 만 65세 이상 전화를 통한 계약은 45일 이내)에 청약을 철회할 수 있으며, 접수일로부터 3영업일 이내에 납입한 보험료를 환급합니다. (단, 진단계약, 약정기간 90일 이하 계약, 전문금융소비자 계약은 철회 불가)</p>
+<p><b>품질보증제도(계약취소):</b> 약관 및 청약서를 전달받지 못하거나 약관의 중요한 내용을 설명받지 못한 때, 또는 청약서에 자필서명(전자서명 포함)을 하지 않은 경우 계약 성립일부터 3개월 이내에 계약을 취소할 수 있으며, 납입 보험료와 함께 보험계약대출이율을 연단위 복리로 계산한 이자를 지급합니다.</p>
+<p><b>부활(효력회복):</b> 보험료 연체로 계약이 해지되었으나 해약환급금을 받지 않은 경우, 해지된 날부터 3년 이내에 부활을 청약할 수 있습니다.</p>
+<p><b>위법계약해지권:</b> 회사가 금융소비자보호법상 법위반 행위를 한 경우, 계약체결일로부터 5년 이내, 위반사항을 안 날부터 1년 이내에 증빙서류를 첨부하여 계약 해지를 요구할 수 있습니다.</p>
+<p><b>지정대리청구인 제도:</b> 계약자, 피보험자, 보험수익자가 동일한 경우 계약 체결 시 또는 계약 체결 이후 2인 이내의 지정대리청구인(2인 지정 시 대표대리인 지정 필요)을 지정할 수 있습니다.</p>
+</div></details>
+<details><summary>예금자보호 · 비례보상 · 보험금 미지급 사유 · 해약환급금</summary><div class="acc-body">
+<p><b>예금자보호법:</b> 본 보험계약은 예금자보호법에 따라 해약환급금(또는 만기 시 보험금)에 기타지급금을 합한 금액이 1인당 "최고 1억 원까지"(본 보험회사의 여타 보호상품과 합산) 보호되며, 사고보험금도 별도로 1인당 "최고 1억 원까지" 보호됩니다. (단, 법인 계약은 보호 제외)</p>
+<p><b>다수계약 비례보상:</b> 실손의료비 및 배상책임 관련 담보는 동일한 위험을 보장하는 다수의 계약 체결 시 약관에 따라 비례보상됩니다.</p>
+<p><b>보험금을 지급하지 않는 사유:</b> 피보험자·수익자·계약자의 고의 사고, 임신/출산/산후기(보장개시일 2년 지난 습관성 유산 등 제외), 전쟁/혁명/내란/폭동, 전문등반/글라이더/스쿠버다이빙/모터보트/오토바이 경기 등 위험 직무 및 동호회 활동 중 사고.</p>
+<p><b>해약환급금이 적은 이유:</b> 보험은 위험보장과 저축을 겸비한 제도로서 납입 보험료 중 일부는 사고 보험금으로, 일부는 영업 차감 경비(모집수수료, 유지관리비 등)로 사용되므로 중도 해지 시 환급금이 납입 보험료보다 적거나 없을 수 있습니다.</p>
+</div></details>
+
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+<div class="legal-box">
+  <p class="lb-title">[모집종사자 및 대리점 법적 고지]</p>
+  <p>모집주체: ㈜엠금융서비스 드림캐쳐 대리점 <span class="sep">|</span> 대리점등록번호: 2009028021<br>사업자등록번호: 214-88-36425 <span class="sep">|</span> 개인정보관리책임자: 박원호</p>
+  <p class="lb-title">[용도별 연락처 안내]</p>
+  <ul class="tel-list">
+    <li>24시간 상담접수 대표번호: <a href="tel:070-4693-6495">070-4693-6495</a></li>
+    <li>동의철회 / 마케팅 중지 청구(Do-Not Call) / 고객상담: <a href="tel:1544-1683">1544-1683</a></li>
+  </ul>
+  <p class="lb-note">※ 해당 대리점은 보험사로부터 보험계약체결권을 부여받지 아니한 금융상품판매대리·중개업자임을 명시합니다.</p>
+</div>
+<div class="review-list">
+  <p class="lb-title">준법감시인 심의필</p>
+  <ul>
+    <li>KB 3.N.5 슬기로운 간편건강보험 PLUS: KB손해보험 준법감시인 심의필 제2026-1477호 (2026.06.12~2027.06.11)</li>
+    <li>KB 5.10.10 플러스 건강보험: KB손해보험 준법감시인 심의필 제2026-2848호 (2026.09.29~2027.09.28)</li>
+    <li>KB 9회주는 암보험Plus: KB손해보험 준법감시인 심의필 제2026-2189호 (2026.08.10~2027.08.09)</li>
+    <li>KB The건강한 치아보험: KB손해보험 준법감시인 심의필 제2026-1715호 (2026.07.07~2027.07.06)</li>
+    <li>KB 플러스 운전자상해보험: KB손해보험 준법감시인 심의필 제2026-3191호 (2026.11.03~2027.11.02)</li>
+  </ul>
+  <p class="lb-title">민원 상담 및 분쟁 조정</p>
+  <ul>
+    <li>KB손해보험 대표콜센터: 1544-0114 / ㈜엠금융서비스: 1544-1683</li>
+    <li>금융감독원 민원상담: 국번없이 1332 / 인터넷 www.fss.or.kr</li>
+    <li>금융감독원 보험범죄 신고센터: 국번없이 1332 (보험사기방지 특별법 제8조에 의거 10년 이하 징역 또는 5천만 원 이하 벌금)</li>
+  </ul>
+</div>
+
+    <p class="copy">ⓒ KB손해보험 LC 장성호. 본 페이지는 보험 상품 안내를 위한 광고이며, 자세한 내용은 상품설명서 및 약관을 확인하시기 바랍니다.</p>
+  </div>
+</footer>
+
+<a class="fab" href="tel:010-8588-6479"><i>📞</i><span><small>장성호 LC 직통</small>전화 상담하기</span></a>
+<nav class="mbar" aria-label="빠른 상담">
+  <a class="m-tel" href="tel:010-8588-6479">📞 전화 상담</a>
+  <a class="m-form" href="#consult">📝 상담 신청</a>
+  <a class="m-kakao" href="#" aria-label="카카오톡 상담" data-todo="카카오톡 채널 URL 교체">💬</a>
+</nav>
+<script>
+// 탭 전환
+document.querySelectorAll('[data-tab]').forEach(function(btn){
+  btn.addEventListener('click',function(){
+    var g=btn.closest('[data-tabs]');
+    g.querySelectorAll('[data-tab]').forEach(function(b){b.classList.toggle('on',b===btn);b.setAttribute('aria-selected',b===btn)});
+    g.querySelectorAll('[data-panel]').forEach(function(p){p.hidden=p.dataset.panel!==btn.dataset.tab});
+  });
+});
+// 생년월일·연락처 입력 정리
+var bd=document.getElementById('f-birth'); if(bd) bd.addEventListener('input',function(){bd.value=bd.value.replace(/\D/g,'').slice(0,6)});
+var ph=document.getElementById('f-phone'); if(ph) ph.addEventListener('input',function(){var v=ph.value.replace(/\D/g,'').slice(0,11);ph.value=v.length>7?v.replace(/(\d{3})(\d{3,4})(\d{4})/,'$1-$2-$3'):v.length>3?v.slice(0,3)+'-'+v.slice(3):v});
+// 폼 제출 (시안: 실제 전송 없음 — 오픈 시 전송처 연결)
+var form=document.getElementById('consult-form');
+if(form) form.addEventListener('submit',function(e){
+  e.preventDefault();
+  var msg=document.getElementById('form-msg');
+  if(!/^\d{6}$/.test(bd.value)){msg.textContent='생년월일 6자리를 숫자로 입력해 주세요. (예: 750101)';msg.className='form-msg err';bd.focus();return}
+  if(!/^01\d-\d{3,4}-\d{4}$/.test(ph.value)){msg.textContent='휴대전화 번호를 정확히 입력해 주세요.';msg.className='form-msg err';ph.focus();return}
+  msg.textContent='상담 신청이 접수되었습니다. 장성호 LC가 곧 연락드리겠습니다. (시안 화면 — 실제 전송되지 않음)';
+  msg.className='form-msg ok'; form.reset();
+});
+</script>
+
+</body>
+</html>
